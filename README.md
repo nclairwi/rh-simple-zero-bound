@@ -39,7 +39,7 @@ The frozen earlier experiment and its failed larger SDP search are preserved in 
 
 ## Reproduce
 
-The key proof sources, acknowledgments, and verification receipts are browsable in this repository. The complete expanded build sources, numerical research caches, and all historical logs are supplied in **RH_Simple_Zero_Public_Source.zip** on the [Releases page](https://github.com/nclairwi/rh-simple-zero-bound/releases). Extract that archive into a separate directory and run the commands below from its `rh-simple-zero-bound` directory. The companion frozen proof-export archive is supplied there for replay without rebuilding the source modules.
+The key proof sources, acknowledgments, and verification receipts are browsable in this repository. **The downloadable archives are prepared in a draft release and are not yet public.** Publication of the complete expanded sources, numerical research caches, historical logs, and frozen exports is awaiting the owner's explicit approval. When published on the [Releases page](https://github.com/nclairwi/rh-simple-zero-bound/releases), extract **RH_Simple_Zero_Public_Source.zip** into a separate directory and run the commands below from its `rh-simple-zero-bound` directory. The companion frozen proof-export archive will support replay without rebuilding the source modules.
 
 Python 3.11 or later, NumPy, SciPy, and zstandard are needed. The pinned Lean runtime downloads several gigabytes and requires substantial scratch space.
 

@@ -1,0 +1,12 @@
+{
+  "id": "nclairwi-knausgard-refined-critical-8573168",
+  "displayName": "Nik Clair-Williams",
+  "score": {
+    "numerator": "8573168",
+    "denominator": "10000000"
+  },
+  "method": "Rational Gram-certificate refinement of Knausgård’s 1/16 localised-matrix proof, using Xu and Bui–Heath-Brown inputs; distinct-zero theorem with the ranked RH foundation.",
+  "summary": "Proposes the exact 85.73168% distinct-critical-line bound on (T,2T] and (0,T], with multiplicity in each denominator. Reuses Kristian Muri Knausgård’s analytic framework, with Yuanda Xu and H. M. Bui–D. R. Heath-Brown inputs. Nik Clair-Williams with GPT-6.2 Astra refined the exact Gram factors. This submission raises the cutoff within that unchanged certificate; 12 cutoff literals change in four source chunks. All matrix identities and the residual inequality remain Lean kernel computations. Uses the ranked Main RH foundation. Full independent replay remains subject to this verifier. Source and acknowledgments: https://github.com/nclairwi/rh-simple-zero-bound",
+  "model": "GPT-6.2 Astra (OpenAI)",
+  "harness": "Codex"
+}

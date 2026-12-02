@@ -1,0 +1,17 @@
+{
+  "kernel": "lean",
+  "status": -9,
+  "seconds": 450.53,
+  "peak_rss_kib": 5954056,
+  "minimum_available_memory_kib": 1328460,
+  "export_sha256": "39376e5a44179d70c95bab73450afe473a100e0c0816b37d3dadb5884d7e9598",
+  "binary_sha256": "12c38901cdbfab178f1bf6145dd30012e9a3b2c11ca695292a5884fa3cbaddb6",
+  "config": null,
+  "stack_limit_bytes": -1,
+  "module_search_paths_removed": true,
+  "targets": [
+    "certified_dyadic",
+    "certified_cumulative"
+  ],
+  "matched_export_manifest_sha256": "a4f9f38c92cc1d1730ada4283e450c79fe1535b2596e909771834c9864914a94"
+}

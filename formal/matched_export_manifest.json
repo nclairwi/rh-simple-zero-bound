@@ -1,0 +1,26 @@
+{
+  "candidate_export_sha256": "39376e5a44179d70c95bab73450afe473a100e0c0816b37d3dadb5884d7e9598",
+  "reference_export_sha256": "b97ccfc311c7b1765de3ca3470a86fb9d62e66b1d9afabbb2394b9b33fe6090a",
+  "reference_source_sha256": "fb527ba1533f674664878636cac0cc090e3acdaea9cf435d932ff439ca26fdd0",
+  "match_log_sha256": "268b55bef5a2e1fd79812ef2e5ad85c5568ac3a6a33163b6d224ec310126c424",
+  "match_stage": {
+    "stage": "match exact statements, primitives, and permitted axioms",
+    "status": 0,
+    "seconds": 92.83
+  },
+  "sources": {
+    "compact_candidate_sha256": "981b357c16f7fa3c7c7dae478b89524adb62b50cd8af968db0debaa6e0074db6",
+    "module_source_audit_sha256": "af866368bfa335fd62b98d5191a2dcbf7d0d9d939111b8a6c4b37087e706bc16",
+    "final_statement_source_sha256": "d5c31058b519ad37f6b31f06aea63894ca88583bc49ba345495ffc6dd9b766ae",
+    "source_loader_sha256": "68765d3064b0798e0efdcfba35eb09a3248ad77f69c74136717d85f5fa89470d"
+  },
+  "targets": [
+    "certified_dyadic",
+    "certified_cumulative"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

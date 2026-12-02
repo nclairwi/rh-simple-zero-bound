@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite this repository and credit the upstream mathematical authors in ACKNOWLEDGMENTS.md. GPT-6.2 Astra (OpenAI), through Codex, provided AI research and implementation assistance."
+type: software
+title: "RH-conditional simple-zero certificate refinement: 0.7146088"
+authors:
+  - family-names: Clair-Williams
+    given-names: Nik
+    affiliation: Independent researcher
+    website: https://github.com/nclairwi
+repository-code: https://github.com/nclairwi/rh-simple-zero-bound
+license: Apache-2.0
+abstract: >-
+  A numerical certificate refinement of Kristian Muri Knausgard's analytic
+  framework, developed with GPT-6.2 Astra through OpenAI Codex. The target
+  asymptotic simple-zero proportion is 893261/1250000, conditional on RH,
+  in dyadic and cumulative windows. The archived source build and exact
+  statement/axiom comparison passed. Standalone full-export replay remains
+  unfinished. This is not a current leaderboard-record claim.
+keywords:
+  - Riemann zeta function
+  - simple zeros
+  - Lean
+  - formal mathematics
+  - exact certificates
+  - AI-assisted research

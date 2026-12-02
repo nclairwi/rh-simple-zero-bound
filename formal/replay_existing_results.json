@@ -1,0 +1,27 @@
+[
+  {
+    "stage": "audit modular source against compact candidate",
+    "status": 0,
+    "seconds": 7.46
+  },
+  {
+    "stage": "compile corrected reference signatures",
+    "status": 0,
+    "seconds": 378.2
+  },
+  {
+    "stage": "export corrected reference statements",
+    "status": 0,
+    "seconds": 628.32
+  },
+  {
+    "stage": "match exact statements, primitives, and permitted axioms",
+    "status": 0,
+    "seconds": 92.83
+  },
+  {
+    "stage": "nanoda independent replay",
+    "status": -9,
+    "seconds": 629.21
+  }
+]

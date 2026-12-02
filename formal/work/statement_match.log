@@ -1,0 +1,1 @@
+Matched target declarations and checked axiom dependencies: #[certified_dyadic, certified_cumulative]; allowlist: #[propext, Classical.choice, Quot.sound]

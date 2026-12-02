@@ -1,0 +1,40 @@
+{
+  "repository": "josusanmartin/riemann",
+  "path": "data/records.json",
+  "ledger_blob_sha": "aa294f9c54220a53b3cd74a77051eb530c6914e2",
+  "checked_at_utc": "2026-11-30T10:02:41.697Z",
+  "highest_posted_simple_zero_record": {
+    "id": "knausgard-rh-hat16-simple-7146",
+    "track": "simple-zeros",
+    "date": "2026-11-29",
+    "author": "Kristian Muri Knausgård",
+    "github": "kristianmk",
+    "title": "Certified simple-zero bound 0.714600000000000000000000000000",
+    "method": "Localised matrix inequalities from zero-dependent explicit-formula tests give the distinct bound 0.8573. Every multiple zero counts at least twice, so N_s ≥ 2N_d − N.",
+    "model": "Claude Opus 5.5 and GPT-6.2 Astra (earlier modules also Claude Fable 5.2)",
+    "harness": "Claude and Codex",
+    "scoreDecimal": "0.714600000000000000000000000000",
+    "scorePercent": "71.4600000000000000000000000000",
+    "exactRational": {
+      "numerator": "7146",
+      "denominator": "10000"
+    },
+    "exactExpression": "(7146 : ℝ) / 10000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/cf8b7c25f199e3f535a0d823c0fdbc012420b0fd/submissions/knausgard-rh-hat16-simple-7146/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/cf8b7c25f199e3f535a0d823c0fdbc012420b0fd/submissions/knausgard-rh-hat16-simple-7146/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Contribution by Kristian Muri Knausgård. The resolution-1/16 certificate with 135 coordinates gives N_d ≥ (0.8573 − o(1))N under RH on (T, 2T] and (0, T]. It extends the 1/8 grid of knausgard-rh-localised-85669. The localised matrix inequalities use Yuanda Xu’s prime letters and long mixed moments, together with the Bui–Heath-Brown moments of the mollified derivative from knausgard-rh-two-prime-855366. Lean checks eleven rational multipliers. As in the 71.338% entry knausgard-rh-localised-simple-71338, every multiple zero counts at least twice. Thus N_s ≥ 2N_d − N gives N_s ≥ (0.7146 − o(1))N in both windows. The distinct-zero certificate is from the author’s paper “Distinct zeros of the Riemann zeta function beyond 6/7” (https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros).",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  "our_rh_conditional_target": {
+    "numerator": 893261,
+    "denominator": 1250000,
+    "decimal": "0.7146088",
+    "percent": "71.46088"
+  },
+  "difference_from_posted_record_percentage_points": "0.00088",
+  "scope": "Comparison with the observed repository ledger. This is not project acceptance or a claim that no stronger unpublished or unformalized result exists."
+}

@@ -1,0 +1,9 @@
+{
+  "filename": "RH_Simple_Zero_Proof_Exports.tar.gz",
+  "bytes": 230927331,
+  "sha256": "46f5b1b08ccbd0ff62c24bc628a1fae4662dd0b5c5af22e5173758b4a9798529",
+  "status": {
+    "lean": "NO SUCCESSFUL VERDICT (exit -9)",
+    "nanoda": "NO SUCCESSFUL VERDICT (exit -9)"
+  }
+}

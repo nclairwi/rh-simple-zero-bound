@@ -1,0 +1,18 @@
+{
+  "export": "work/conditional.ndjson",
+  "export_bytes": 1077734587,
+  "export_sha256": "39376e5a44179d70c95bab73450afe473a100e0c0816b37d3dadb5884d7e9598",
+  "sources": {
+    "compact_candidate_sha256": "981b357c16f7fa3c7c7dae478b89524adb62b50cd8af968db0debaa6e0074db6",
+    "module_source_audit_sha256": "af866368bfa335fd62b98d5191a2dcbf7d0d9d939111b8a6c4b37087e706bc16",
+    "final_statement_source_sha256": "d5c31058b519ad37f6b31f06aea63894ca88583bc49ba345495ffc6dd9b766ae",
+    "source_loader_sha256": "68765d3064b0798e0efdcfba35eb09a3248ad77f69c74136717d85f5fa89470d"
+  },
+  "lean_elaboration_receipt_sha256": "0c051aa21c63d2af70a469124241b6ed7ac8f51ece76f5f826ff97bcfd0495be",
+  "export_stage": {
+    "stage": "export",
+    "status": 0,
+    "seconds": 902.08
+  },
+  "reason": "Preserve the successfully exported candidate while repairing the reference declaration kind. The candidate proof and types are unchanged."
+}

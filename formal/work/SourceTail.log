@@ -1,0 +1,3 @@
+'candidate_strict_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'conditional_simple_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'conditional_simple_bound_cumulative' depends on axioms: [propext, Classical.choice, Quot.sound]

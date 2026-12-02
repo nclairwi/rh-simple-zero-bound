@@ -1,0 +1,13 @@
+# Downloaded toolchain, generated binary objects, and local configuration.
+__pycache__/
+*.pyc
+*.olean
+*.olean.private
+*.olean.server
+*.ilean
+*.ir
+*.ndjson
+formal/work/lean_environment.json
+formal/work/ChallengeDeps.olean
+*.partial
+.DS_Store

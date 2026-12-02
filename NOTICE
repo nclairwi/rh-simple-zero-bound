@@ -1,0 +1,27 @@
+RH-conditional simple-zero certificate refinement
+Prepared for public release by Nik Clair-Williams with GPT-6.2 Astra (OpenAI),
+through Codex, 2026.
+
+This work derives from Kristian Muri Knausgård's 71.46% simple-zero submission
+in josusanmartin/riemann, pinned at
+cf8b7c25f199e3f535a0d823c0fdbc012420b0fd.
+
+The original analytic framework is Knausgård's. Direct mathematical inputs
+include Yuanda Xu's long mixed moments and the mollified-derivative moments
+of H. M. Bui and D. R. Heath-Brown. Earlier foundations and the mathematical
+software contributors are credited in ACKNOWLEDGMENTS.md and
+upstream/THIRD_PARTY_NOTICES.md.
+
+Changes in this derivative: revised exact 32-bit dyadic Gram factors,
+recomputed certificate outputs and rational target, explicit RH-conditional
+wrappers, modular compilation and source auditing, verification scripts,
+and research documentation. The compact candidate carries a derivative-change
+notice. Original source attribution and the Apache-2.0 license are retained.
+Recorded proof-source hashes are unchanged by public-repository preparation.
+
+GPT-6.2 Astra is acknowledged for AI research and implementation assistance.
+The upstream submission also credits Claude Opus 5.5 and GPT-6.2 Astra,
+with earlier modules using Claude Fable 5.2.
+
+This notice does not assert current-record status, independent full-export
+verification, challenge acceptance, or endorsement by any credited party.

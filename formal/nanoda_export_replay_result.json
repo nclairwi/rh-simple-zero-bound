@@ -1,0 +1,37 @@
+{
+  "kernel": "nanoda",
+  "status": -9,
+  "seconds": 635.54,
+  "peak_rss_kib": 5693088,
+  "minimum_available_memory_kib": 1358276,
+  "export_sha256": "39376e5a44179d70c95bab73450afe473a100e0c0816b37d3dadb5884d7e9598",
+  "binary_sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762",
+  "config": {
+    "export_file_path": "/workspace/scratch/ae3c8961e158/RH_Simple_Zero_Attack/formal/work/conditional.ndjson",
+    "use_stdin": false,
+    "permitted_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unpermitted_axiom_hard_error": true,
+    "num_threads": 1,
+    "nat_extension": true,
+    "string_extension": true,
+    "pp_to_stdout": true,
+    "print_axioms": true,
+    "print_success_message": true
+  },
+  "stack_limit_bytes": -1,
+  "allocator_environment": {
+    "MALLOC_ARENA_MAX": "1",
+    "MALLOC_TRIM_THRESHOLD_": "131072",
+    "MALLOC_MMAP_THRESHOLD_": "131072"
+  },
+  "module_search_paths_removed": true,
+  "targets": [
+    "certified_dyadic",
+    "certified_cumulative"
+  ],
+  "matched_export_manifest_sha256": "a4f9f38c92cc1d1730ada4283e450c79fe1535b2596e909771834c9864914a94"
+}
